@@ -1,9 +1,13 @@
 # Party Words
 
-> Free multiplayer charades, drawing, and miming party game for iOS and Android.
+> Free local multiplayer charades, drawing, and miming party game for iOS and Android.
 
 ## Overview
-- **Website**: https://party-words.github.io/
-- **Android**: https://play.google.com/store/apps/details?id=drodriguez.apps.Words
-- **iOS**: https://apps.apple.com/us/app/id1608977829
+Party Words turns one phone and zero preparation into a chaotic team-based party game. Split into teams, pick a word set (Animals, Films, Food, Actions, Video Games, The Simpsons, Jobs, Geography, Art, Literature, Everyday Things), and race the timer by drawing (no letters or numbers) or miming (zero sounds).
+
+## Links
+- **Website (EN)**: https://party-words.github.io/
+- **Website (ES)**: https://party-words.github.io/es/
+- **Android (Google Play)**: https://play.google.com/store/apps/details?id=drodriguez.apps.Words
+- **iOS (App Store)**: https://apps.apple.com/us/app/id1608977829
 - **Contact**: drodriguez.apps@gmail.com
