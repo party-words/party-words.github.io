@@ -1,3 +1,4 @@
+import '@/styles/base.scss'
 import { createSSRApp } from 'vue'
 import type { SiteLocale } from '@/config/routes'
 import HomeView from '@/views/HomeView.vue'
