@@ -1,8 +1,7 @@
-# public/
-.hugo_build.lock
-themes/ananke
-go.mod
-go.sum
+.DS_Store
 node_modules
 dist
-.cache
+dist-ssr
+coverage
+*.local
+.eslintcache
