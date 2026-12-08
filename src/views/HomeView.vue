@@ -1,34 +1,31 @@
 <template>
   <PageShell :locale="locale" current-page="home">
-    <main id="main-content" class="section-shell" style="padding-block: 3rem">
-      <div class="party-card" style="padding: 2rem">
-        <span class="party-pill">{{
-          locale === 'es' ? 'Gratis en iOS y Android' : 'Free on iOS & Android'
-        }}</span>
-        <h1 style="margin-top: 1rem; font-size: var(--text-display)">
-          {{
-            locale === 'es'
-              ? 'Party Words — Juego de Mímica, Dibujo y Charadas'
-              : 'Party Words — Free Charades, Drawing & Miming Game'
-          }}
-        </h1>
-        <p style="margin-top: 1rem; max-width: 60ch">
-          {{
-            locale === 'es'
-              ? 'Reúne a tus amigos o familia, forma equipos y demuestra si dibujas mejor que un niño de tres años o si tu mímica merece un Goya.'
-              : 'Gather your friends and family, split into teams, and find out who draws like a toddler and who deserves an Oscar for dramatic miming.'
-          }}
-        </p>
-      </div>
+    <main id="main-content">
+      <HeroSection :locale="locale" :content="content" />
+      <ModesSection :content="content" />
+      <ScreenshotsSection :locale="locale" />
+      <HowItWorksSection :content="content" />
+      <SetsPreviewSection :content="content" :word-sets-url="PAGE_URLS.wordSets[locale]" />
+      <FaqSection :locale="locale" :content="content" />
     </main>
   </PageShell>
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue'
 import PageShell from '@/components/layout/PageShell.vue'
-import type { SiteLocale } from '@/config/routes'
+import FaqSection from '@/components/sections/FaqSection.vue'
+import HeroSection from '@/components/sections/HeroSection.vue'
+import HowItWorksSection from '@/components/sections/HowItWorksSection.vue'
+import ModesSection from '@/components/sections/ModesSection.vue'
+import ScreenshotsSection from '@/components/sections/ScreenshotsSection.vue'
+import SetsPreviewSection from '@/components/sections/SetsPreviewSection.vue'
+import { PAGE_URLS, type SiteLocale } from '@/config/routes'
+import { SITE_CONTENT } from '@/content/siteContent'
 
-defineProps<{
+const props = defineProps<{
   locale: SiteLocale
 }>()
+
+const content = computed(() => SITE_CONTENT[props.locale])
 </script>
