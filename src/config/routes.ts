@@ -65,8 +65,22 @@ export const PAGE_TITLES: Record<PageKey, Record<SiteLocale, string>> = {
   },
 }
 
-// Active Vite MPA entry points (expanded as subpage HTML files are added in PR 5 & PR 6)
+// Active Vite MPA entry points
 export const PAGE_ROUTES: PageRoute[] = [
   { key: 'home', locale: 'en', htmlPath: 'index.html', urlPath: '/' },
   { key: 'home', locale: 'es', htmlPath: 'es/index.html', urlPath: '/es/' },
+  { key: 'howToPlay', locale: 'en', htmlPath: 'how-to-play/index.html', urlPath: '/how-to-play/' },
+  {
+    key: 'howToPlay',
+    locale: 'es',
+    htmlPath: 'es/como-jugar/index.html',
+    urlPath: '/es/como-jugar/',
+  },
+  { key: 'wordSets', locale: 'en', htmlPath: 'word-sets/index.html', urlPath: '/word-sets/' },
+  {
+    key: 'wordSets',
+    locale: 'es',
+    htmlPath: 'es/categorias/index.html',
+    urlPath: '/es/categorias/',
+  },
 ]
