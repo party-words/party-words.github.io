@@ -37,4 +37,52 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/categorias/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/word-sets/" />
   </url>
+  <url>
+    <loc>https://party-words.github.io/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/politica-de-privacidad/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/privacy-policy/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/es/politica-de-privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/politica-de-privacidad/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/privacy-policy/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/terms-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/terms-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/terminos-y-condiciones/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/terms-conditions/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/es/terminos-y-condiciones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/terms-conditions/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/terminos-y-condiciones/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/terms-conditions/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/eula/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/eula/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/eula/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/eula/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/es/eula/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/eula/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/eula/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/eula/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/data-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/data-deletion/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/eliminacion-de-datos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/data-deletion/" />
+  </url>
+  <url>
+    <loc>https://party-words.github.io/es/eliminacion-de-datos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://party-words.github.io/data-deletion/" />
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://party-words.github.io/es/eliminacion-de-datos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://party-words.github.io/data-deletion/" />
+  </url>
 </urlset>

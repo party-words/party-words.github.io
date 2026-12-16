@@ -29,6 +29,7 @@ export function detectBrowserLocale(): SiteLocale {
 
 export function maybeRedirectOnFirstVisit(currentPage: PageKey, currentLocale: SiteLocale): void {
   if (typeof window === 'undefined' || typeof navigator === 'undefined') return
+  if (currentLocale !== 'en') return
   if (BOT_USER_AGENT_RE.test(navigator.userAgent)) return
 
   let stored: string | null = null
