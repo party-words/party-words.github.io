@@ -83,4 +83,42 @@ export const PAGE_ROUTES: PageRoute[] = [
     htmlPath: 'es/categorias/index.html',
     urlPath: '/es/categorias/',
   },
+  {
+    key: 'privacy',
+    locale: 'en',
+    htmlPath: 'privacy-policy/index.html',
+    urlPath: '/privacy-policy/',
+  },
+  {
+    key: 'privacy',
+    locale: 'es',
+    htmlPath: 'es/politica-de-privacidad/index.html',
+    urlPath: '/es/politica-de-privacidad/',
+  },
+  {
+    key: 'terms',
+    locale: 'en',
+    htmlPath: 'terms-conditions/index.html',
+    urlPath: '/terms-conditions/',
+  },
+  {
+    key: 'terms',
+    locale: 'es',
+    htmlPath: 'es/terminos-y-condiciones/index.html',
+    urlPath: '/es/terminos-y-condiciones/',
+  },
+  { key: 'eula', locale: 'en', htmlPath: 'eula/index.html', urlPath: '/eula/' },
+  { key: 'eula', locale: 'es', htmlPath: 'es/eula/index.html', urlPath: '/es/eula/' },
+  {
+    key: 'dataDeletion',
+    locale: 'en',
+    htmlPath: 'data-deletion/index.html',
+    urlPath: '/data-deletion/',
+  },
+  {
+    key: 'dataDeletion',
+    locale: 'es',
+    htmlPath: 'es/eliminacion-de-datos/index.html',
+    urlPath: '/es/eliminacion-de-datos/',
+  },
 ]

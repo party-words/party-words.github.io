@@ -18,30 +18,43 @@
   - ASO store metadata: `/Users/dani/repos/party-words/keywords.md`
   - App configuration & SDKs: `/Users/dani/repos/party-words/pubspec.yaml`, `AndroidManifest.xml`, `Info.plist`
   - Theme & colors: `/Users/dani/repos/party-words/lib/main.dart`, `/Users/dani/repos/party-words/lib/pages/new-set/colors.dart`
-  - Copied assets origin: `/Users/dani/repos/party-words/assets/` (ConcertOne font, animal SVGs, mode SVGs, set SVGs, screenshots, icon) and store badges (`store_android.avif`, `store_ios.avif`).
+  - Copied assets origin: `/Users/dani/repos/party-words/assets/` (`ConcertOne-Regular.ttf`, animal SVGs, mode SVGs, set SVGs, localized screenshots, icon) and store badges (`store_android.avif`, `store_ios.avif`).
 
 ## Architecture & Pages (Real MPA, Non-SPA)
 
-- Built with **Vue 3 + TypeScript + Vite MPA + build-time SSR pre-rendering** (`vue/server-renderer`), producing static HTML files per route and language (no client-only SPA shell).
+- Built with **Vue 3 + TypeScript + Vite MPA + build-time SSR pre-rendering** (`vue/server-renderer`), producing 14 static HTML files across English and Spanish (`es-ES`).
 - Navigation uses standard `<a href="...">` links; Vue hydrates interactive controls (`createSSRApp`) on each page.
-- **Current Page Map**:
+- **Localized Page Map**:
   - Home: `/` (`en`) | `/es/` (`es-ES`)
-  - _(Planned in upcoming PRs: How to Play, Word Sets, Privacy Policy, Terms & Conditions, EULA, Data Deletion)_
+  - How to Play: `/how-to-play/` (`en`) | `/es/como-jugar/` (`es-ES`)
+  - Word Sets: `/word-sets/` (`en`) | `/es/categorias/` (`es-ES`)
+  - Privacy Policy: `/privacy-policy/` (`en`) | `/es/politica-de-privacidad/` (`es-ES`)
+  - Terms & Conditions: `/terms-conditions/` (`en`) | `/es/terminos-y-condiciones/` (`es-ES`)
+  - EULA: `/eula/` (`en`) | `/es/eula/` (`es-ES`)
+  - Data Deletion: `/data-deletion/` (`en`) | `/es/eliminacion-de-datos/` (`es-ES`)
 
 ## Project Structure
 
 ```text
 .
 ├── .github/workflows/       # CI (PRs, develop, main) and GitHub Pages CD (on main)
-├── index.html               # English home entry
-├── es/index.html            # Spanish (es-ES) home entry
-├── public/                  # Static files: app-ads.txt, robots.txt, sitemap.xml, llms.txt
+├── index.html               # English home entry (+ subpage HTML entries)
+├── es/                      # Spanish (es-ES) MPA HTML entries
+├── public/                  # Static files: app-ads.txt, robots.txt, sitemap.xml, llms.txt, icon.png, og-image.png, fonts/
 ├── scripts/
 │   ├── prerender.mjs        # Build-time Vue SSR pre-renderer for all MPA HTML files
 │   └── verify_seo_build.mjs # Post-build HTML, hreflang, canonical, and landmark validator
 └── src/
+    ├── assets/              # App screenshots, icon, animal/mode/set SVGs, store_android.avif, store_ios.avif
+    ├── components/
+    │   ├── layout/          # SiteHeader, SiteFooter, LanguageSwitcher, PageShell
+    │   ├── sections/        # HeroSection, ModesSection, ScreenshotsSection, HowItWorksSection, SetsPreviewSection, FaqSection
+    │   └── shared/          # StoreButtons
+    ├── composables/         # useLocale (first-visit redirect, localStorage persistence, title/lang sync)
     ├── config/              # Route definitions and SITE_URL
-    ├── views/               # Page root components
+    ├── content/             # siteContent.ts, legalContent.ts
+    ├── styles/              # tokens.scss, base.scss
+    ├── views/               # HomeView, HowToPlayView, WordSetsView, LegalPageView
     ├── __tests__/           # Vitest unit & component tests
     ├── entry-server.ts      # SSR render helper
     └── main.ts              # Client hydration entry

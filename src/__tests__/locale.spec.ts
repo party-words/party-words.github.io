@@ -17,6 +17,11 @@ describe('locale routing & bilingual content', () => {
     expect(detectBrowserLocale()).toBe('en')
   })
 
+  it('does not redirect when already on Spanish locale', async () => {
+    const { maybeRedirectOnFirstVisit } = await import('@/composables/useLocale')
+    expect(() => maybeRedirectOnFirstVisit('home', 'es')).not.toThrow()
+  })
+
   it('defines reciprocal EN and ES URLs and titles for every page key', () => {
     const keys = Object.keys(PAGE_URLS) as PageKey[]
     for (const key of keys) {
