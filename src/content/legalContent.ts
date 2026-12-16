@@ -43,31 +43,25 @@ export const LEGAL_CONTENT: Record<SiteLocale, LegalLocaleContent> = {
             ],
           },
           {
-            heading: '3. Permissions the App Requests',
-            paragraphs: [
-              'Party Words requests approximate/fine location permission (Android ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION and iOS NSLocationWhenInUseUsageDescription) solely to determine whether regional privacy regulations (such as GDPR, CCPA, or LGPD) apply so we can show the appropriate consent dialog.',
-            ],
-          },
-          {
-            heading: '4. Third-Party Services',
+            heading: '3. Third-Party Services',
             paragraphs: [
               'The free version of Party Words displays ads via Google Mobile Ads (AdMob) and mediation partners (Meta Audience Network and Liftoff Monetize / Vungle). Optional in-app purchases (such as removing ads) are processed by Google Play Billing and Apple App Store.',
             ],
           },
           {
-            heading: '5. This Website',
+            heading: '4. This Website',
             paragraphs: [
               'This promotional website uses browser localStorage strictly to remember your chosen language (English or Spanish). We do not use advertising trackers or invasive analytics cookies on this site.',
             ],
           },
           {
-            heading: '6. Children',
+            heading: '5. Children',
             paragraphs: [
               'Party Words is a family-friendly game, and we do not knowingly collect personal data from children under 13 (or the applicable age in your jurisdiction). If you believe personal information was provided, contact drodriguez.apps@gmail.com so we can delete it promptly.',
             ],
           },
           {
-            heading: '7. Changes to This Policy',
+            heading: '6. Changes to This Policy',
             paragraphs: [
               'We may update this Privacy Policy as the app evolves. Material updates will be reflected by updating the "Last updated" date at the top of this page.',
             ],
@@ -188,31 +182,25 @@ export const LEGAL_CONTENT: Record<SiteLocale, LegalLocaleContent> = {
             ],
           },
           {
-            heading: '3. Permisos que solicita la app',
-            paragraphs: [
-              'Party Words solicita permiso de ubicación aproximada o precisa (ACCESS_COARSE_LOCATION / ACCESS_FINE_LOCATION en Android y NSLocationWhenInUseUsageDescription en iOS) únicamente para determinar si aplican normativas regionales de privacidad (RGPD, CCPA o LGPD) y mostrar el diálogo de consentimiento adecuado.',
-            ],
-          },
-          {
-            heading: '4. Servicios de terceros',
+            heading: '3. Servicios de terceros',
             paragraphs: [
               'La versión gratuita muestra anuncios mediante Google Mobile Ads (AdMob) y socios de mediación (Meta Audience Network y Liftoff Monetize / Vungle). Las compras opcionales dentro de la app (como eliminar anuncios) se gestionan mediante Google Play Billing y Apple App Store.',
             ],
           },
           {
-            heading: '5. Este sitio web',
+            heading: '4. Este sitio web',
             paragraphs: [
               'Esta web promocional solo utiliza localStorage del navegador para recordar el idioma elegido (español o inglés). No usamos cookies publicitarias ni rastreadores invasivos.',
             ],
           },
           {
-            heading: '6. Menores',
+            heading: '5. Menores',
             paragraphs: [
               'Party Words es un juego apto para familias y no recopilamos de forma consciente datos personales de menores de 13 años (o la edad aplicable según la ley). Si crees que se ha enviado información personal, escríbenos a drodriguez.apps@gmail.com para eliminarla.',
             ],
           },
           {
-            heading: '7. Cambios en esta política',
+            heading: '6. Cambios en esta política',
             paragraphs: [
               'Podemos actualizar esta Política de Privacidad conforme evolucione la app, reflejando cualquier cambio en la fecha de actualización.',
             ],
