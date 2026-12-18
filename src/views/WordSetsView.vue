@@ -15,6 +15,20 @@
         </div>
       </section>
 
+      <section class="custom-sets section-shell" aria-labelledby="custom-sets-title">
+        <div class="party-card custom-sets__card">
+          <span class="party-pill">{{ content.sets.custom.eyebrow }}</span>
+          <h2 id="custom-sets-title">{{ content.sets.custom.title }}</h2>
+          <p class="custom-sets__description">{{ content.sets.custom.description }}</p>
+          <ul class="custom-sets__highlights">
+            <li v-for="item in content.sets.custom.highlights" :key="item">
+              <span class="custom-sets__check" aria-hidden="true">✓</span>
+              <span>{{ item }}</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <SetsPreviewSection :content="content" :show-all="true" />
 
       <section class="mascot-parade section-shell">
@@ -80,6 +94,54 @@ const content = computed(() => SITE_CONTENT[props.locale])
   margin-top: var(--space-s);
   max-inline-size: 56ch;
   color: var(--color-ink-muted);
+}
+
+.custom-sets {
+  padding-block: var(--space-xl);
+}
+
+.custom-sets__card {
+  padding: var(--space-xl);
+  background: var(--color-surface-mint);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-s);
+
+  h2 {
+    font-size: var(--text-title);
+  }
+}
+
+.custom-sets__description {
+  max-inline-size: 62ch;
+  color: var(--color-ink-muted);
+}
+
+.custom-sets__highlights {
+  list-style: none;
+  margin: var(--space-xs) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s);
+
+  li {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2xs);
+    padding: 0.4rem 0.85rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    font-size: var(--text-small);
+    font-weight: 600;
+  }
+}
+
+.custom-sets__check {
+  color: var(--color-brand);
+  font-weight: 800;
 }
 
 .mascot-parade {

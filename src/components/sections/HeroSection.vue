@@ -32,16 +32,12 @@
           height="72"
           aria-hidden="true"
         />
-        <div class="hero__phone party-card">
+        <div class="hero__emblem party-card">
           <img
-            :src="heroScreenshot"
-            :alt="
-              locale === 'es'
-                ? 'Pantalla principal de Party Words mostrando equipos y modos de juego'
-                : 'Party Words home screen showing teams and game modes'
-            "
-            width="320"
-            height="640"
+            :src="appIcon"
+            :alt="locale === 'es' ? 'Icono de Party Words' : 'Party Words app icon'"
+            width="200"
+            height="200"
             fetchpriority="high"
             decoding="async"
           />
@@ -61,21 +57,17 @@
 </template>
 
 <script setup lang="ts">
-import { computed } from 'vue'
 import gorillaMascot from '@/assets/animals/gorilla.svg'
 import unicornMascot from '@/assets/animals/unicorn.svg'
-import screenEn from '@/assets/screenshots/en/1.png'
-import screenEs from '@/assets/screenshots/es/1.png'
+import appIcon from '@/assets/icon.png'
 import StoreButtons from '@/components/shared/StoreButtons.vue'
 import type { SiteLocale } from '@/config/routes'
 import type { SiteContent } from '@/content/siteContent'
 
-const props = defineProps<{
+defineProps<{
   locale: SiteLocale
   content: SiteContent
 }>()
-
-const heroScreenshot = computed(() => (props.locale === 'es' ? screenEs : screenEn))
 </script>
 
 <style scoped lang="scss">
@@ -150,17 +142,19 @@ const heroScreenshot = computed(() => (props.locale === 'es' ? screenEs : screen
   padding-block: var(--space-s);
 }
 
-.hero__phone {
-  width: min(100%, 17.5rem);
-  padding: 0.5rem;
-  background: var(--color-border);
-  border-radius: 1.75rem;
+.hero__emblem {
+  width: min(100%, 14.5rem);
+  padding: var(--space-m);
+  background: var(--color-surface);
+  border-radius: 2rem;
   box-shadow: var(--shadow-card-lg);
+  display: grid;
+  place-items: center;
 
   img {
     width: 100%;
     height: auto;
-    border-radius: 1.25rem;
+    border-radius: 1.35rem;
   }
 }
 
