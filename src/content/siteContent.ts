@@ -63,6 +63,12 @@ export interface SiteContent {
     title: string
     subtitle: string
     ctaLabel: string
+    custom: {
+      eyebrow: string
+      title: string
+      description: string
+      highlights: string[]
+    }
     items: WordSetItem[]
   }
   faq: {
@@ -174,6 +180,17 @@ export const SITE_CONTENT: Record<SiteLocale, SiteContent> = {
       subtitle:
         'From everyday objects to Springfield trivia, pick a deck that fits your crowd—or mix them up.',
       ctaLabel: 'Explore all word sets',
+      custom: {
+        eyebrow: 'Custom Word Sets',
+        title: 'Create your own sets for free — play on different devices',
+        description:
+          'Want inside jokes, family trivia, or a niche theme? Build your own custom word sets for free right inside Party Words and play with them across different phones and tablets.',
+        highlights: [
+          '100% free to create custom sets',
+          'Play your sets on different devices',
+          'Mix custom decks with built-in categories',
+        ],
+      },
       items: [
         {
           id: 'animals',
@@ -373,6 +390,17 @@ export const SITE_CONTENT: Record<SiteLocale, SiteContent> = {
       subtitle:
         'Desde objetos cotidianos hasta cine o Los Simpson: elige la temática que mejor encaje con tu grupo.',
       ctaLabel: 'Ver todas las categorías',
+      custom: {
+        eyebrow: 'Categorías Personalizadas',
+        title: 'Crea tus propios sets gratis y juega en distintos dispositivos',
+        description:
+          '¿Quieres bromas internas, palabras de tu grupo o una temática única? Crea tus propias categorías personalizadas gratis en Party Words y juega con ellas en diferentes móviles y tablets.',
+        highlights: [
+          'Crea sets personalizados totalmente gratis',
+          'Juega con tus sets en distintos dispositivos',
+          'Combina tus mazos con las categorías incluidas',
+        ],
+      },
       items: [
         {
           id: 'animals',

@@ -48,7 +48,7 @@
     ├── assets/              # App screenshots, icon, animal/mode/set SVGs, store_android.avif, store_ios.avif
     ├── components/
     │   ├── layout/          # SiteHeader, SiteFooter, LanguageSwitcher, PageShell
-    │   ├── sections/        # HeroSection, ModesSection, ScreenshotsSection, HowItWorksSection, SetsPreviewSection, FaqSection
+    │   ├── sections/        # HeroSection, ModesSection, HowItWorksSection, SetsPreviewSection, FaqSection
     │   └── shared/          # StoreButtons
     ├── composables/         # useLocale (first-visit redirect, localStorage persistence, title/lang sync)
     ├── config/              # Route definitions and SITE_URL

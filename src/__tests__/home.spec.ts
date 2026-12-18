@@ -25,6 +25,7 @@ describe('HomeView', () => {
     })
 
     expect(wrapper.find('h1').text()).toContain('Dibuja fatal')
-    expect(wrapper.findAll('.shot-card')).toHaveLength(4)
+    expect(wrapper.find('.screenshots').exists()).toBe(false)
+    expect(wrapper.find('.hero__phone').exists()).toBe(false)
   })
 })
